@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "key": "bug-tracker",
+    "title": "Bug tracker",
+    "description": "Triage, fix and verify defects, sorted by severity.",
+    "icon": "BugReport",
+    "accent": "#c62828"
+  },
+  "format": "nextboards",
+  "version": 1,
+  "board": {
+    "title": "Bug tracker",
+    "description": null,
+    "background": "#c62828",
+    "background_type": "color",
+    "params": {
+      "default_view": "kanban"
+    }
+  },
+  "labels": [
+    {
+      "ref": "l1",
+      "title": "Critical",
+      "color": "#d32f2f"
+    },
+    {
+      "ref": "l2",
+      "title": "Major",
+      "color": "#ef6c00"
+    },
+    {
+      "ref": "l3",
+      "title": "Minor",
+      "color": "#558b2f"
+    }
+  ],
+  "stages": [
+    {
+      "ref": "s1",
+      "title": "New",
+      "color": null,
+      "wip_limit": null,
+      "ordering": 0
+    },
+    {
+      "ref": "s2",
+      "title": "Triaged",
+      "color": null,
+      "wip_limit": null,
+      "ordering": 1
+    },
+    {
+      "ref": "s3",
+      "title": "In Progress",
+      "color": null,
+      "wip_limit": null,
+      "ordering": 2
+    },
+    {
+      "ref": "s4",
+      "title": "Fixed",
+      "color": null,
+      "wip_limit": null,
+      "ordering": 3
+    },
+    {
+      "ref": "s5",
+      "title": "Verified",
+      "color": null,
+      "wip_limit": null,
+      "ordering": 4
+    }
+  ],
+  "cards": [
+    {
+      "ref": "c1",
+      "stage_ref": "s1",
+      "title": "Example: crash when saving an empty form",
+      "description": "Steps to reproduce, expected and actual behaviour. Triage sets the severity label.",
+      "priority": "high",
+      "start_date": null,
+      "due_date": null,
+      "due_has_time": 0,
+      "completed": 0,
+      "cover_color": null,
+      "is_template": 0,
+      "label_refs": [
+        "l2"
+      ],
+      "assignees": [],
+      "checklists": [],
+      "comments": [],
+      "attachments": []
+    }
+  ]
+}

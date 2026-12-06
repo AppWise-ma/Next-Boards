@@ -1,0 +1,21 @@
+{
+  "name": "next-boards",
+  "owner": {
+    "name": "AppWise (NextSoftware)",
+    "url": "https://www.nextsoftware.dev"
+  },
+  "metadata": {
+    "description": "AI skills for Next Boards, the Kanban project and task board for Joomla.",
+    "version": "6.1.0"
+  },
+  "plugins": [
+    {
+      "name": "next-boards",
+      "source": "./",
+      "description": "Skills for Next Boards (Joomla Kanban): work with boards over MCP, migrate from Trello, Asana, Jira and Monday, build board templates, set up and troubleshoot Next Boards.",
+      "version": "6.1.0",
+      "category": "productivity",
+      "keywords": ["joomla", "kanban", "project-management", "trello-alternative", "mcp", "next-boards"]
+    }
+  ]
+}

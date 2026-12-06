@@ -1,0 +1,20 @@
+# Next Boards: AI tools
+
+> Next Boards is a Kanban project and task board for Joomla 4, 5 and 6 (workspaces, boards, lists, cards, Inbox, My Tasks, Planner, automations, custom fields, time tracking, clients, client review). This repository holds its MCP server set-up and Agent Skills; the extension itself is at https://www.nextsoftware.dev/joomla-extensions/next-boards (documentation: https://www.nextsoftware.dev/documentation/next-boards).
+
+## MCP server
+- [Connect an AI client](mcp/README.md): enable the MCP Server app, make an MCP key (`nbm_`) with the toolsets it may use, add the server
+- [Claude Code](mcp/clients/claude-code.md), [Claude Desktop](mcp/clients/claude-desktop.md), [Cursor](mcp/clients/cursor.md), [VS Code](mcp/clients/vscode.md), [Windsurf](mcp/clients/windsurf.md), [other clients](mcp/clients/other.md)
+- [Tool reference](docs/tools.md): every tool and prompt with its arguments, grouped by toolset, with dry run and undo
+
+## Skills
+- [nextboards-mcp-workflows](skills/nextboards-mcp-workflows/SKILL.md): stand-ups, status reports, Inbox triage, sprint planning, notes to cards over MCP
+- [nextboards-migrate](skills/nextboards-migrate/SKILL.md): move from Trello, Asana, Jira, Monday.com, GitHub Projects, ClickUp or spreadsheets
+- [nextboards-template-builder](skills/nextboards-template-builder/SKILL.md): design a board and produce an importable template
+- [nextboards-admin-guide](skills/nextboards-admin-guide/SKILL.md): install and configure Next Boards
+- [nextboards-troubleshooting](skills/nextboards-troubleshooting/SKILL.md): diagnose and fix problems
+
+## Formats
+- [Board JSON schema](schemas/board-snapshot.schema.json): export, import and template format
+- [Cards CSV](schemas/cards-csv.md): CSV import columns
+- [Example templates](examples/)

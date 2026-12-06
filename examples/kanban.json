@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "key": "kanban",
+    "title": "Kanban",
+    "description": "The classic three columns: to do, in progress, done.",
+    "icon": "ViewKanban",
+    "accent": "#1976d2"
+  },
+  "format": "nextboards",
+  "version": 1,
+  "board": {
+    "title": "Kanban",
+    "description": null,
+    "background": null,
+    "background_type": "color",
+    "params": {
+      "default_view": "kanban"
+    }
+  },
+  "labels": [],
+  "stages": [
+    {
+      "ref": "s1",
+      "title": "To Do",
+      "color": null,
+      "wip_limit": null,
+      "ordering": 0
+    },
+    {
+      "ref": "s2",
+      "title": "In Progress",
+      "color": null,
+      "wip_limit": null,
+      "ordering": 1
+    },
+    {
+      "ref": "s3",
+      "title": "Done",
+      "color": null,
+      "wip_limit": null,
+      "ordering": 2
+    }
+  ],
+  "cards": [
+    {
+      "ref": "c1",
+      "stage_ref": "s1",
+      "title": "Welcome to your board",
+      "description": "Cards are pieces of work. Drag them between stages as they progress, and open one to add details, a checklist or comments.",
+      "priority": null,
+      "start_date": null,
+      "due_date": null,
+      "due_has_time": 0,
+      "completed": 0,
+      "cover_color": null,
+      "is_template": 0,
+      "label_refs": [],
+      "assignees": [],
+      "checklists": [
+        {
+          "title": "Get started",
+          "items": [
+            {
+              "title": "Rename or add a stage",
+              "completed": 0
+            },
+            {
+              "title": "Create your first card",
+              "completed": 0
+            },
+            {
+              "title": "Invite your team",
+              "completed": 0
+            }
+          ]
+        }
+      ],
+      "comments": [],
+      "attachments": []
+    }
+  ]
+}

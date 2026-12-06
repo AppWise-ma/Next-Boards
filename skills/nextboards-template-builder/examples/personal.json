@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "key": "personal",
+    "title": "Personal",
+    "description": "Plan your own week: today, this week, later.",
+    "icon": "Person",
+    "accent": "#2e7d32"
+  },
+  "format": "nextboards",
+  "version": 1,
+  "board": {
+    "title": "Personal",
+    "description": null,
+    "background": null,
+    "background_type": "color",
+    "params": {
+      "default_view": "kanban"
+    }
+  },
+  "labels": [],
+  "stages": [
+    {
+      "ref": "s1",
+      "title": "Today",
+      "color": null,
+      "wip_limit": null,
+      "ordering": 0
+    },
+    {
+      "ref": "s2",
+      "title": "This Week",
+      "color": null,
+      "wip_limit": null,
+      "ordering": 1
+    },
+    {
+      "ref": "s3",
+      "title": "Later",
+      "color": null,
+      "wip_limit": null,
+      "ordering": 2
+    },
+    {
+      "ref": "s4",
+      "title": "Done",
+      "color": null,
+      "wip_limit": null,
+      "ordering": 3
+    }
+  ],
+  "cards": []
+}

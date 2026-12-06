@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "key": "scrum",
+    "title": "Scrum",
+    "description": "Backlog to done in sprints, with a WIP limit on work in progress.",
+    "icon": "DirectionsRun",
+    "accent": "#6a1b9a"
+  },
+  "format": "nextboards",
+  "version": 1,
+  "board": {
+    "title": "Scrum",
+    "description": "Plan sprints from the backlog and keep work in progress small.",
+    "background": "#6a1b9a",
+    "background_type": "color",
+    "params": {
+      "default_view": "kanban"
+    }
+  },
+  "labels": [
+    {
+      "ref": "l1",
+      "title": "Bug",
+      "color": "#d32f2f"
+    },
+    {
+      "ref": "l2",
+      "title": "Feature",
+      "color": "#2e7d32"
+    },
+    {
+      "ref": "l3",
+      "title": "Chore",
+      "color": "#455a64"
+    }
+  ],
+  "stages": [
+    {
+      "ref": "s1",
+      "title": "Backlog",
+      "color": null,
+      "wip_limit": null,
+      "ordering": 0
+    },
+    {
+      "ref": "s2",
+      "title": "Sprint Backlog",
+      "color": null,
+      "wip_limit": null,
+      "ordering": 1
+    },
+    {
+      "ref": "s3",
+      "title": "In Progress",
+      "color": null,
+      "wip_limit": 3,
+      "ordering": 2
+    },
+    {
+      "ref": "s4",
+      "title": "In Review",
+      "color": null,
+      "wip_limit": null,
+      "ordering": 3
+    },
+    {
+      "ref": "s5",
+      "title": "Done",
+      "color": null,
+      "wip_limit": null,
+      "ordering": 4
+    }
+  ],
+  "cards": [
+    {
+      "ref": "c1",
+      "stage_ref": "s1",
+      "title": "Example story: as a user I can sign in",
+      "description": "Write stories from the user's point of view and move them into the sprint backlog at planning.",
+      "priority": "medium",
+      "start_date": null,
+      "due_date": null,
+      "due_has_time": 0,
+      "completed": 0,
+      "cover_color": null,
+      "is_template": 0,
+      "label_refs": [
+        "l2"
+      ],
+      "assignees": [],
+      "checklists": [],
+      "comments": [],
+      "attachments": []
+    }
+  ]
+}

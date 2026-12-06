@@ -1,0 +1,85 @@
+# Features
+
+The full feature list, grouped by area. Linked words open the in-depth guide.
+
+- **[Boards](features/boards.md)**
+  - Unlimited boards, started blank or from a template: Kanban, Scrum, Bug tracker, Content calendar, Personal
+  - Finding a board
+    - Star the boards you use most
+    - Find the others under Recently viewed, by search, or with the board switcher (`b`)
+  - Backgrounds: colours, gradients or your own image
+  - Duplicate a board with or without its cards and members
+  - Archive a board when it is finished, restore it later
+- **[Workspaces](features/workspaces.md)**
+  - Group boards by team, department or client, each workspace with its own admins and members
+  - Three levels of visibility per board: Private, Workspace, Public
+  - A switcher in the header narrows the boards page, [My Tasks](features/my-tasks.md), the [Planner](features/planner.md) and the [Dashboard](features/dashboard-and-reports.md) to one workspace
+- **[Kanban board](features/kanban-board.md)**
+  - Drag cards between stages and stages along the board, with changes saved as you drop
+  - WIP limits per stage, with a warning colour when a stage is full
+  - Filters
+    - By text, label, member, due date and custom field
+    - Hide or highlight the matches
+    - The address keeps the filter, so a link shows the same view
+  - A dock opens your [Inbox](features/inbox.md) and [Planner](features/planner.md) beside the board for dragging cards across
+  - Board activity log, card aging and card numbers
+- **[Cards](features/cards.md)**
+  - Title, Markdown description, priority, start and due dates, due reminders, several assignees, watchers, coloured labels and a cover
+  - Checklists
+    - Items can each have an assignee and a due date
+    - Items can be turned into cards
+  - Attachments by upload, drag-and-drop or paste
+  - Comments with @mentions and emoji reactions, next to the card's full history
+  - Card templates, and mirrors that show one card on a second board
+- **[Custom fields](features/custom-fields.md)**
+  - Text, number, date, checkbox and dropdown fields, defined per board
+  - Shown on the card front, as columns in the List view and as filters
+- **[List, Calendar and Roadmap views](features/views.md)**
+  - List: every card in a sortable table, with bulk actions on the selected rows
+  - Calendar: cards on their due dates in month, week or agenda layout, with drag to reschedule
+  - Roadmap: bars from start date to due date, by week, month or quarter
+- **Personal work**
+  - [Inbox](features/inbox.md)
+    - A private list per user for things not sorted yet
+    - Add from any page with one key, send a card there from a board, or forward an e-mail to your private address
+  - [Planner](features/planner.md)
+    - Your own day and week calendar of time blocks
+    - Drag cards onto it from a board, your Inbox or the To plan list
+    - Blocks are private
+  - [My Tasks](features/my-tasks.md)
+    - Every card and checklist item assigned to you, across all boards, grouped by due date
+    - A private calendar address for Google Calendar, Outlook and Apple Calendar
+- **[Automation](features/automation.md)**
+  - Rules that act when a card is added, moved, completed, labelled or due soon
+  - Buttons on cards and on the board that run a set of actions on demand
+  - Commands that run every day or every week
+  - A log of what ran
+- **[Notifications and e-mail](features/notifications.md)**
+  - In-app notifications and e-mails for assignments, mentions, comments, moves, completions and due dates
+  - Each user chooses per event, and between instant e-mails and a daily digest
+  - Due reminders per card, with defaults per board and per site
+- **[Dashboard and reports](features/dashboard-and-reports.md)**
+  - Dashboard: your work today, starred boards and recent activity
+  - Reports: throughput, cards by stage, label usage, member workload and due-date overview, with CSV export and print
+- **[Import and export](features/import-export.md)**
+  - A whole board as JSON, to back up or move to another site
+  - Cards as CSV, out to a spreadsheet and back in with a preview and a per-row report
+- **[Keyboard shortcuts and search](features/keyboard-shortcuts.md)**
+  - Single-key shortcuts for the common actions, and `?` to list them
+  - `Ctrl+K` searches workspaces, boards and cards
+  - `#12` jumps to a card by number
+- **Phones and offline**
+  - A dedicated [phone app](features/phone-app.md) with five tabs and three board layouts
+  - Optional: [install it as an app and keep working without a connection](features/offline-and-pwa.md)
+- **Access and administration**
+  - [Roles](configuration/access-and-permissions.md)
+    - Board roles: admin, member and observer
+    - Workspace roles
+    - Site-wide roles assignable to users or Joomla groups
+  - Works in the administrator and on the site; [frontend users](configuration/frontend-access.md) need no backend access
+  - An [App Manager](configuration/app-manager.md) to switch off what you do not use, and [site settings](configuration/settings.md) for defaults and limits
+  - Light and dark themes that follow Joomla
+  - In English, Arabic (right to left), German, Spanish, French, Italian, Dutch and Portuguese (Brazil); every text can be changed with Joomla's language overrides ([Languages](configuration/languages.md))
+  - Dates and times in each user's own [time zone](configuration/time-zones.md)
+- **[AI features](ai.md)**
+  - Coming soon: MCP server, Agent Skills, AI-ready documentation and AI help inside Next Boards

@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "key": "content-calendar",
+    "title": "Content calendar",
+    "description": "Take posts and articles from idea to published.",
+    "icon": "CalendarMonth",
+    "accent": "#00838f"
+  },
+  "format": "nextboards",
+  "version": 1,
+  "board": {
+    "title": "Content calendar",
+    "description": null,
+    "background": "#00838f",
+    "background_type": "color",
+    "params": {
+      "default_view": "kanban"
+    }
+  },
+  "labels": [
+    {
+      "ref": "l1",
+      "title": "Blog",
+      "color": "#1976d2"
+    },
+    {
+      "ref": "l2",
+      "title": "Social",
+      "color": "#c2185b"
+    },
+    {
+      "ref": "l3",
+      "title": "Newsletter",
+      "color": "#7b1fa2"
+    }
+  ],
+  "stages": [
+    {
+      "ref": "s1",
+      "title": "Ideas",
+      "color": null,
+      "wip_limit": null,
+      "ordering": 0
+    },
+    {
+      "ref": "s2",
+      "title": "Drafting",
+      "color": null,
+      "wip_limit": null,
+      "ordering": 1
+    },
+    {
+      "ref": "s3",
+      "title": "Editing",
+      "color": null,
+      "wip_limit": null,
+      "ordering": 2
+    },
+    {
+      "ref": "s4",
+      "title": "Scheduled",
+      "color": null,
+      "wip_limit": null,
+      "ordering": 3
+    },
+    {
+      "ref": "s5",
+      "title": "Published",
+      "color": null,
+      "wip_limit": null,
+      "ordering": 4
+    }
+  ],
+  "cards": [
+    {
+      "ref": "c1",
+      "stage_ref": "s1",
+      "title": "Example: five tips for better boards",
+      "description": "Give scheduled pieces a due date and switch to the calendar view to see the plan.",
+      "priority": null,
+      "start_date": null,
+      "due_date": null,
+      "due_has_time": 0,
+      "completed": 0,
+      "cover_color": null,
+      "is_template": 0,
+      "label_refs": [
+        "l1"
+      ],
+      "assignees": [],
+      "checklists": [],
+      "comments": [],
+      "attachments": []
+    }
+  ]
+}

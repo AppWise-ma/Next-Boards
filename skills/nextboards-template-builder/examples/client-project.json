@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "key": "client-project",
+    "title": "Client project",
+    "description": "An agency project from brief to delivery, with internal and client review.",
+    "icon": "Work",
+    "accent": "#00897b"
+  },
+  "format": "nextboards",
+  "version": 1,
+  "board": {
+    "title": "Client project",
+    "description": "From the client's brief to delivery. Cards move right as work progresses; client feedback comes back into In progress.",
+    "background": "#00897b",
+    "background_type": "color",
+    "params": { "default_view": "kanban", "card_aging": true, "card_aging_days": 7 }
+  },
+  "labels": [
+    { "ref": "l1", "title": "Design", "color": "#6a1b9a" },
+    { "ref": "l2", "title": "Development", "color": "#1565c0" },
+    { "ref": "l3", "title": "Copy", "color": "#ef6c00" },
+    { "ref": "l4", "title": "Blocked", "color": "#d32f2f" }
+  ],
+  "fields": [
+    { "ref": "f1", "name": "Estimate (hours)", "type": "number", "options": null, "show_on_front": true },
+    { "ref": "f2", "name": "Billable", "type": "checkbox", "options": null, "show_on_front": false },
+    {
+      "ref": "f3", "name": "Phase", "type": "dropdown", "show_on_front": true,
+      "options": [
+        { "id": "p1", "label": "Discovery", "color": "#546e7a" },
+        { "id": "p2", "label": "Build", "color": "#1565c0" },
+        { "id": "p3", "label": "Launch", "color": "#2e7d32" }
+      ]
+    }
+  ],
+  "stages": [
+    { "ref": "s1", "title": "Brief", "color": null, "wip_limit": null, "ordering": 0 },
+    { "ref": "s2", "title": "In progress", "color": null, "wip_limit": 5, "ordering": 1 },
+    { "ref": "s3", "title": "Internal review", "color": null, "wip_limit": 3, "ordering": 2 },
+    { "ref": "s4", "title": "Client review", "color": null, "wip_limit": null, "ordering": 3 },
+    { "ref": "s5", "title": "Approved", "color": null, "wip_limit": null, "ordering": 4 },
+    { "ref": "s6", "title": "Delivered", "color": null, "wip_limit": null, "ordering": 5 }
+  ],
+  "cards": [
+    {
+      "ref": "c1", "stage_ref": "s1", "title": "How this board works",
+      "description": "Each card is one deliverable. **Brief** holds what the client asked for. Move a card to **Internal review** when it is ready for a colleague, and to **Client review** when the client should see it. Feedback sends it back to **In progress**.",
+      "priority": null, "start_date": null, "due_date": null, "due_has_time": 0, "completed": 0, "cover_color": null, "is_template": 0,
+      "label_refs": [], "fields": {}, "assignees": [],
+      "checklists": [ { "title": "First steps", "items": [
+        { "title": "Add the team as board members", "completed": 0 },
+        { "title": "Turn the brief into one card per deliverable", "completed": 0 },
+        { "title": "Set due dates for the client review rounds", "completed": 0 }
+      ] } ],
+      "comments": []
+    },
+    {
+      "ref": "c2", "stage_ref": "s1", "title": "New deliverable",
+      "description": "**What**: \n\n**For whom**: \n\n**Done when**: \n\n**Links**: ",
+      "priority": "medium", "start_date": null, "due_date": null, "due_has_time": 0, "completed": 0, "cover_color": null, "is_template": 1,
+      "label_refs": [], "fields": { "f2": "1", "f3": "p2" }, "assignees": [],
+      "checklists": [ { "title": "Delivery", "items": [
+        { "title": "Draft", "completed": 0 },
+        { "title": "Internal review", "completed": 0 },
+        { "title": "Client review", "completed": 0 },
+        { "title": "Final files delivered", "completed": 0 }
+      ] } ],
+      "comments": []
+    },
+    {
+      "ref": "c3", "stage_ref": "s2", "title": "Homepage design",
+      "description": "Two directions for the homepage hero, based on the moodboard.",
+      "priority": "high", "start_date": null, "due_date": null, "due_has_time": 0, "completed": 0, "cover_color": null, "is_template": 0,
+      "label_refs": ["l1"], "fields": { "f1": "12", "f2": "1", "f3": "p2" }, "assignees": [],
+      "checklists": [], "comments": []
+    },
+    {
+      "ref": "c4", "stage_ref": "s1", "title": "Write the About page",
+      "description": "About 400 words, the client's story and team.",
+      "priority": "medium", "start_date": null, "due_date": null, "due_has_time": 0, "completed": 0, "cover_color": null, "is_template": 0,
+      "label_refs": ["l3"], "fields": { "f1": "4", "f2": "1", "f3": "p2" }, "assignees": [],
+      "checklists": [], "comments": []
+    }
+  ]
+}

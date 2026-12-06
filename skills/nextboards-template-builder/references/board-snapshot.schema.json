@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/AppWise-ma/Next-Boards/schemas/board-snapshot.schema.json",
+  "title": "Next Boards board export (format nextboards, version 1)",
+  "description": "A whole board as Next Boards exports it (Board settings > Import / Export > Export JSON) and imports it (Boards > More ways to create a board > Import from JSON). Also the format of board templates. Objects refer to each other by `ref` strings that only have to be unique inside the file. Unknown keys are ignored. Limits: 5 MB, 5,000 cards, 200 lists, 200 labels.",
+  "type": "object",
+  "required": ["format", "version", "board"],
+  "properties": {
+    "format": { "const": "nextboards" },
+    "version": { "const": 1 },
+    "meta": {
+      "description": "Only in board templates (presets): how the template is listed.",
+      "type": "object",
+      "properties": {
+        "key": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "icon": { "type": "string", "description": "A Material icon name, e.g. DirectionsRun" },
+        "accent": { "$ref": "#/$defs/color" }
+      }
+    },
+    "board": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "maxLength": 191, "description": "The import form can override it." },
+        "description": { "type": ["string", "null"], "description": "HTML or plain text; unsafe HTML is removed." },
+        "background": { "type": ["string", "null"], "description": "A #rrggbb colour, or a gradient name when background_type is gradient." },
+        "background_type": { "enum": ["color", "gradient"], "default": "color" },
+        "params": {
+          "type": "object",
+          "description": "Board preferences; unknown keys are dropped.",
+          "properties": {
+            "default_view": { "enum": ["kanban", "list", "calendar", "roadmap"] },
+            "notify_members": { "type": "boolean" },
+            "card_aging": { "type": "boolean" },
+            "card_aging_days": { "type": "integer", "minimum": 1 },
+            "show_card_numbers": { "type": "boolean" },
+            "due_reminder_default": { "type": ["integer", "null"], "description": "Minutes before the due time" }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "background_type": { "const": "gradient" } }, "required": ["background_type"] },
+          "then": { "properties": { "background": { "enum": ["ocean", "sunset", "forest", "grape", "peach", "midnight", "aurora", "citrus"] } } }
+        }
+      ]
+    },
+    "labels": {
+      "type": "array",
+      "maxItems": 200,
+      "items": {
+        "type": "object",
+        "required": ["ref", "title"],
+        "properties": {
+          "ref": { "type": "string" },
+          "title": { "type": "string", "maxLength": 191 },
+          "color": { "$ref": "#/$defs/color", "description": "Defaults to #cccccc" }
+        }
+      }
+    },
+    "fields": {
+      "description": "Custom fields of the board.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["ref", "name", "type"],
+        "properties": {
+          "ref": { "type": "string" },
+          "name": { "type": "string", "maxLength": 191 },
+          "type": { "enum": ["text", "number", "date", "checkbox", "dropdown"] },
+          "options": {
+            "description": "Dropdown options only. A card's value for a dropdown is the option id.",
+            "type": ["array", "null"],
+            "items": {
+              "type": "object",
+              "required": ["id", "label"],
+              "properties": {
+                "id": { "type": "string" },
+                "label": { "type": "string" },
+                "color": { "$ref": "#/$defs/color" }
+              }
+            }
+          },
+          "show_on_front": { "type": ["boolean", "integer"], "description": "Show the value as a badge on the card face." }
+        }
+      }
+    },
+    "stages": {
+      "description": "The lists of the board, left to right.",
+      "type": "array",
+      "maxItems": 200,
+      "items": {
+        "type": "object",
+        "required": ["ref", "title"],
+        "properties": {
+          "ref": { "type": "string" },
+          "title": { "type": "string", "maxLength": 191 },
+          "color": { "$ref": "#/$defs/color" },
+          "wip_limit": { "type": ["integer", "null"], "minimum": 0, "description": "Most cards the list should hold; null or 0 = no limit." },
+          "ordering": { "type": "integer" }
+        }
+      }
+    },
+    "cards": {
+      "type": "array",
+      "maxItems": 5000,
+      "items": {
+        "type": "object",
+        "required": ["stage_ref", "title"],
+        "properties": {
+          "ref": { "type": "string" },
+          "stage_ref": { "type": "string", "description": "The ref of the list it is in; a card whose list is missing is skipped." },
+          "title": { "type": "string", "maxLength": 512 },
+          "description": { "type": ["string", "null"], "description": "Markdown." },
+          "priority": { "enum": ["low", "medium", "high", "urgent", null, ""] },
+          "start_date": { "type": ["string", "null"], "description": "YYYY-MM-DD" },
+          "due_date": { "type": ["string", "null"], "description": "YYYY-MM-DD for a whole day (due_has_time 0), or a UTC date-time 'YYYY-MM-DD HH:MM:SS' / ISO 8601 with offset (due_has_time 1). Unreadable dates are dropped." },
+          "due_has_time": { "enum": [0, 1, true, false] },
+          "completed": { "enum": [0, 1, true, false] },
+          "cover_color": { "$ref": "#/$defs/color" },
+          "estimate_minutes": { "type": ["integer", "null"], "minimum": 0 },
+          "is_template": { "enum": [0, 1, true, false], "description": "A card template rather than a work item." },
+          "label_refs": { "type": "array", "items": { "type": "string" } },
+          "fields": {
+            "description": "Custom field values by field ref: number as a decimal string, date YYYY-MM-DD, checkbox \"1\", dropdown the option id, text as is.",
+            "type": "object",
+            "additionalProperties": { "type": ["string", "number", "boolean", "null"] }
+          },
+          "assignees": {
+            "description": "Joomla usernames. Assigned only when the person exists on the site (and, with 'Add the people assigned in the file as members', becomes a board member).",
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "checklists": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": { "type": "string", "maxLength": 191 },
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["title"],
+                    "properties": {
+                      "title": { "type": "string", "maxLength": 512 },
+                      "completed": { "enum": [0, 1, true, false] },
+                      "due_date": { "type": ["string", "null"], "description": "YYYY-MM-DD" }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "comments": {
+            "description": "Imported comments are recorded as the importing user's.",
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["body"],
+              "properties": {
+                "body": { "type": "string" },
+                "username": { "type": "string" },
+                "created": { "type": "string" }
+              }
+            }
+          },
+          "attachments": {
+            "description": "Ignored when importing from a file: attachments do not travel in an export.",
+            "type": "array"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "color": { "type": ["string", "null"], "pattern": "^#[0-9a-fA-F]{6}$" }
+  }
+}
