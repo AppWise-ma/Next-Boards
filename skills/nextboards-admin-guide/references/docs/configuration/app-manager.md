@@ -75,8 +75,8 @@ Changes are saved together with **Save & apply**.
 | **Quick Search** | The Ctrl+K search disappears. |
 | **CSV import & export** | The CSV buttons disappear. JSON export and import stay. |
 | **PWA** | The app cannot be installed and offline use stops. This one is **off** on a new install. |
-| **REST API** | Services and scripts using the [REST API](../configuration/rest-api.md) are refused at once. Their keys are kept and work again when the app is switched back on. **Off** on a new install. |
-| **Webhooks** | No more [webhook](../configuration/webhooks.md) events are sent, and deliveries waiting for a retry are held. Webhooks are kept. **Off** on a new install. |
+| **REST API** | Services and scripts using the [REST API](../rest-api/getting-started.md) are refused at once. Their keys are kept and work again when the app is switched back on. **Off** on a new install. |
+| **Webhooks** | No more [webhook](../webhooks/setup.md) events are sent, and deliveries waiting for a retry are held. Webhooks are kept. **Off** on a new install. |
 | **MCP Server** | AI tools connected through the [MCP Server](../configuration/mcp-server.md) stop working at once. Their MCP keys are kept. **Off** on a new install. |
 
 ---

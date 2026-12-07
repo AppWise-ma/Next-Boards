@@ -65,7 +65,7 @@ Actions run in the order you put them. An automation can have up to 10.
 | **Remove the due date** | |
 | **Add a checklist** | A title and its items, one per line |
 | **Post a comment** | The text of the comment |
-| **Send a webhook** | One of your webhooks; needs the Webhooks app (see [Webhooks](../configuration/webhooks.md)) |
+| **Send a webhook** | One of your webhooks; needs the Webhooks app (see [Webhooks](../webhooks/setup.md)) |
 
 ---
 

@@ -24,7 +24,7 @@ Work like a support engineer: identify the symptom, check the most likely causes
 | AI assistant cannot connect (MCP) | MCP Server app on, HTTPS, an MCP key (`nbm_`, not a REST API key `nbk_`) that is not revoked, expired or switched off, `Authorization` header reaching PHP (the **Health** tab checks it; else `X-NextBoards-Token`), **Allowed addresses**, the rate limits | `configuration/mcp-server.md` |
 | AI assistant cannot find a tool | The MCP key does not open that toolset, or opens it at **Read** only: **Edit** the key on **Configuration → MCP Server**; or the tool's app is off | `configuration/mcp-server.md` |
 | Undo a change an AI assistant made | The **Changes** tab on **Configuration → MCP Server**, **Undo** (kept 30 days) | `configuration/mcp-server.md` |
-| REST API calls fail, webhooks not delivered | REST API: a REST API key (`nbk_`, not an MCP key), its scopes, the "Web Services - Next Boards" plugin (the **Health** tab). Webhooks: the **Deliveries** tab and the **Health** tab (the "NextBoards - webhooks" scheduled task) | `configuration/rest-api.md`, `configuration/webhooks.md` |
+| REST API calls fail, webhooks not delivered | REST API: a REST API key (`nbk_`, not an MCP key), its scopes, the "Web Services - Next Boards" plugin (the **Health** tab). Webhooks: the **Deliveries** tab and the **Health** tab (the "NextBoards - webhooks" scheduled task) | `rest-api/troubleshooting.md`, `webhooks/setup.md` |
 | Import refused or cards missing after import | Format and limits (5 MB / 5,000 cards for JSON, 2 MB / 2,000 rows for CSV), the import summary's per-row reasons | `features/import-export.md` |
 | Update failed or old version still shown | Download key in the update site, Joomla's update cache, file permissions | `installation.md` |
 

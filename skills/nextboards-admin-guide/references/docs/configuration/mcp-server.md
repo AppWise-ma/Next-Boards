@@ -4,7 +4,7 @@ The MCP Server app lets AI assistants work with your boards. Claude, Cursor, VS 
 
 MCP Server is an app of its own: switch it on in **Configuration → Apps** (it is off on a new site). It works without the other apps. Its tools for time tracking, clients, the Planner and the Inbox show only while those apps are on.
 
-MCP keys work only on the MCP server. The [REST API](../configuration/rest-api.md) has its own keys, and a key of one kind is refused by the other.
+MCP keys work only on the MCP server. The [REST API](../rest-api/getting-started.md) has its own keys, and a key of one kind is refused by the other.
 
 ---
 
@@ -58,7 +58,7 @@ A key also stops working when its owner's Joomla account is blocked or deleted, 
 
 The **Keys** tab shows your site's **MCP server address**:
 
-```
+```text
 https://www.example.com/index.php?option=com_nextboards&task=mcp.handle&format=json
 ```
 

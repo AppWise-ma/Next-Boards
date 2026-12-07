@@ -10,7 +10,7 @@ Only Super Users can open these settings, because they hold the mailbox password
 
 You connect **one mailbox** for the whole site, for example `boards@example.com`. Each user gets their own address on it, made of the mailbox name, a `+`, and a private code:
 
-```
+```text
 boards+3f9a1c0e7b2d4a6f8e1c@example.com
 ```
 

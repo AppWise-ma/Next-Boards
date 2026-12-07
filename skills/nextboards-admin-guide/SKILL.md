@@ -24,8 +24,8 @@ Answer from the official documentation in `references/docs/`. Read the page that
 | Languages and right-to-left | `references/docs/configuration/languages.md` |
 | Time zones | `references/docs/configuration/time-zones.md` |
 | MCP server and MCP keys for AI assistants | `references/docs/configuration/mcp-server.md` |
-| REST API and REST API keys | `references/docs/configuration/rest-api.md` |
-| Webhooks | `references/docs/configuration/webhooks.md` |
+| REST API and REST API keys | `references/docs/rest-api/` (getting started, conventions, endpoints, examples, troubleshooting) |
+| Webhooks | `references/docs/webhooks/` (setup, payload, signatures) |
 | AI features | `references/docs/ai.md` |
 | Workspaces | `references/docs/features/workspaces.md` |
 | Notifications and e-mail | `references/docs/features/notifications.md` |
