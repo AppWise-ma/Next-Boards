@@ -27,6 +27,8 @@ Answer from the official documentation in `references/docs/`. Read the page that
 | REST API and REST API keys | `references/docs/rest-api/` (getting started, conventions, endpoints, examples, troubleshooting) |
 | Webhooks | `references/docs/webhooks/` (setup, payload, signatures) |
 | AI features | `references/docs/ai.md` |
+| Working with an AI assistant (connect, task guides, safety and undo) | `references/docs/working-with-ai/*.md` |
+| Connecting other services (Zapier, Make, n8n, Slack, Google Sheets, calendars, importing from Trello, Asana, Jira) | `references/docs/integrations/*.md` |
 | Workspaces | `references/docs/features/workspaces.md` |
 | Notifications and e-mail | `references/docs/features/notifications.md` |
 | Import and export (JSON, CSV) | `references/docs/features/import-export.md` |

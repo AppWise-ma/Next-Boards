@@ -53,7 +53,9 @@ The **Connect** tab gives the set-up for each client with your address filled in
 
 - [Claude Code](clients/claude-code.md)
 - [Claude Desktop](clients/claude-desktop.md)
-- [Cursor](clients/cursor.md)
+- [Gemini CLI](clients/gemini-cli.md)
+- [Google Antigravity](clients/antigravity.md)
+- [Grok Build (formerly Cursor)](clients/grok-build.md)
 - [VS Code (GitHub Copilot)](clients/vscode.md)
 - [Windsurf](clients/windsurf.md)
 - [Other clients](clients/other.md)

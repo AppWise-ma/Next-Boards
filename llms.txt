@@ -4,7 +4,7 @@
 
 ## MCP server
 - [Connect an AI client](mcp/README.md): enable the MCP Server app, make an MCP key (`nbm_`) with the toolsets it may use, add the server
-- [Claude Code](mcp/clients/claude-code.md), [Claude Desktop](mcp/clients/claude-desktop.md), [Cursor](mcp/clients/cursor.md), [VS Code](mcp/clients/vscode.md), [Windsurf](mcp/clients/windsurf.md), [other clients](mcp/clients/other.md)
+- [Claude Code](mcp/clients/claude-code.md), [Claude Desktop](mcp/clients/claude-desktop.md), [Gemini CLI](mcp/clients/gemini-cli.md), [Google Antigravity](mcp/clients/antigravity.md), [Grok Build, formerly Cursor](mcp/clients/grok-build.md), [VS Code](mcp/clients/vscode.md), [Windsurf](mcp/clients/windsurf.md), [other clients](mcp/clients/other.md)
 - [Tool reference](docs/tools.md): every tool and prompt with its arguments, grouped by toolset, with dry run and undo
 
 ## Skills

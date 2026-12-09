@@ -1,6 +1,6 @@
 # MCP Server
 
-The MCP Server app lets AI assistants work with your boards. Claude, Cursor, VS Code and other tools that speak the Model Context Protocol (MCP) connect to your site with an **MCP key**. You can then ask "what is overdue on the Website board?", "turn these meeting notes into cards" or "write this week's status report", and the assistant reads and changes your boards for you.
+The MCP Server app lets AI assistants work with your boards. Tools that speak the Model Context Protocol (MCP) connect to your site with an **MCP key**. You can then ask "what is overdue on the Website board?", "turn these meeting notes into cards" or "write this week's status report", and the assistant reads and changes your boards for you.
 
 MCP Server is an app of its own: switch it on in **Configuration → Apps** (it is off on a new site). It works without the other apps. Its tools for time tracking, clients, the Planner and the Inbox show only while those apps are on.
 
@@ -40,6 +40,8 @@ Open **Configuration → MCP Server**. Every signed-in user sees it while the ap
 4. Choose when it expires: in 30 days, in 90 days, in a year, or never.
 5. Click **Make key**.
 
+![The New MCP key dialog: a name, the quick choices Read only, Work on cards and Everything I may, and a row per toolset set to Off, Read or Read & write with its tools listed](../images/mcp-key-new@2x.png)
+
 A toolset you cannot use is greyed out with "Not available to you: its app is off, or you lack the permission." For example, the **Time tracking** toolset needs the Time tracking app.
 
 The key is shown **once**. Copy it straight away, together with the ready-made set-up for your AI tool shown under it, then click **I have copied it**. Anyone who has the key can act as you within its toolsets, so keep it as safe as a password.
@@ -62,7 +64,7 @@ The **Keys** tab shows your site's **MCP server address**:
 https://www.example.com/index.php?option=com_nextboards&task=mcp.handle&format=json
 ```
 
-Your AI tool sends the key with every request in the `Authorization: Bearer nbm_…` header. The **Connect** tab gives the exact set-up for Claude Code, Claude Desktop, Cursor, VS Code and Windsurf, with your address filled in. Replace the placeholder with your key, or copy the set-up shown when the key is made, which already holds it.
+Your AI tool sends the key with every request in the `Authorization: Bearer nbm_…` header. The **Connect** tab gives a ready-made set-up for the most used AI tools, with your address filled in. Replace the placeholder with your key, or copy the set-up shown when the key is made, which already holds it.
 
 The MCP server needs HTTPS. Plain HTTP only works on a local development site (`localhost` or a `.test` address).
 
@@ -71,6 +73,8 @@ Set-up guides for every AI tool, and ready-made skills that teach an assistant h
 ## What the assistant can do
 
 The **Tools** tab lists every tool, marks the ones that change data, and shows **App off** or **Not for you** next to a tool you cannot use.
+
+![The Tools tab of the MCP Server page: 34 tools in 7 toolsets, each tool marked Read or Changes data](../images/mcp-tools@2x.png)
 
 | Toolset | Read | With Read & write |
 | --- | --- | --- |
@@ -85,6 +89,8 @@ The **Tools** tab lists every tool, marks the ones that change data, and shows *
 The server also offers ready-made prompts that many AI tools show as commands: **Daily stand-up**, **Weekly status report**, **Triage my Inbox**, **Plan a sprint** and **Meeting notes to cards**.
 
 ## Undo what an assistant changed
+
+![The Changes tab of the MCP Server page listing card, comment and checklist changes made by an assistant, newest first, each with an Undo button](../images/mcp-changes@2x.png)
 
 The **Changes** tab lists everything assistants changed with your MCP keys, newest first. Click **Undo** to put a change back as it was. A card the assistant made is archived, not deleted. Undo is refused when someone has changed the same thing again since, so a later change is never lost.
 
@@ -119,3 +125,10 @@ Changes are kept for 30 days. An assistant can do the same itself: ask it to und
 **The assistant cannot find a tool.** The key does not open that toolset, or opens it at **Read** only. Click **Edit** on the key and raise the level.
 
 **The assistant cannot see a board.** It sees what you see. Open the board in Next Boards as yourself: if you cannot open it either, ask a board admin to add you.
+
+## See also
+
+- [Get started with AI](../working-with-ai/getting-started.md)
+- [Safety and control](../working-with-ai/safety-and-control.md)
+- [AI features](../ai.md)
+- [Agent Skills](../agent-skills.md)

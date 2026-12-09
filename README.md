@@ -2,7 +2,7 @@
 
 **Next Boards** is a Kanban project and task board for Joomla 4, 5 and 6. It gives a team Trello-style boards, lists and cards inside their own Joomla site. The package also includes workspaces, a personal Inbox, My Tasks, a Planner, automations, custom fields, time tracking, clients and client review.
 
-This repository holds the **AI tooling** for Next Boards: its MCP server set-up and ready-made Agent Skills. With them, Claude, Cursor, VS Code and other AI assistants can work with your boards. The Next Boards extension itself is sold and downloaded at **[nextsoftware.dev](https://www.nextsoftware.dev/joomla-extensions/next-boards)**. Try it first on the [live demo](https://demo-nextboards.nextsoftware.dev/).
+This repository holds the **AI tooling** for Next Boards: its MCP server set-up and ready-made Agent Skills. With them, your AI assistant can work with your boards. The Next Boards extension itself is sold and downloaded at **[nextsoftware.dev](https://www.nextsoftware.dev/joomla-extensions/next-boards)**. Try it first on the [live demo](https://demo-nextboards.nextsoftware.dev/).
 
 ![The Next Boards Kanban board in Joomla: lists with cards showing labels, priorities, due dates, checklists and assignees](assets/next-boards-kanban.png)
 
@@ -14,7 +14,7 @@ This repository holds the **AI tooling** for Next Boards: its MCP server set-up 
 
 | Folder | What it is |
 |---|---|
-| [`mcp/`](mcp/README.md) | How to connect each AI client to your site's Next Boards MCP server (Claude Code, Claude Desktop, Cursor, VS Code, Windsurf, and others) |
+| [`mcp/`](mcp/README.md) | How to connect each AI client to your site's Next Boards MCP server (Claude Code, Claude Desktop, Gemini CLI, Google Antigravity, Grok Build, VS Code, Windsurf, and others) |
 | [`skills/`](skills/) | Agent Skills that teach an assistant to work with Next Boards (see below) |
 | [`docs/tools.md`](docs/tools.md) | Every MCP tool and prompt, with its arguments |
 | [`schemas/`](schemas/) | The board JSON format (JSON Schema) and the cards CSV format, for imports and templates |
