@@ -14,7 +14,7 @@ This repository holds the **AI tooling** for Next Boards: its MCP server set-up 
 
 | Folder | What it is |
 |---|---|
-| [`mcp/`](mcp/README.md) | How to connect each AI client to your site's Next Boards MCP server (Claude Code, Claude Desktop, Gemini CLI, Google Antigravity, Grok Build, VS Code, Windsurf, and others) |
+| [`mcp/`](mcp/README.md) | How to connect each AI client to your site's Next Boards MCP server (Claude Code, Claude, Codex, Gemini CLI, Google Antigravity, Grok Build, VS Code, Devin Desktop, and others) |
 | [`skills/`](skills/) | Agent Skills that teach an assistant to work with Next Boards (see below) |
 | [`docs/tools.md`](docs/tools.md) | Every MCP tool and prompt, with its arguments |
 | [`schemas/`](schemas/) | The board JSON format (JSON Schema) and the cards CSV format, for imports and templates |

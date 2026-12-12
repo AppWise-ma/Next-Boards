@@ -1,38 +1,22 @@
-# Next Boards in Claude Desktop
+# Next Boards in Claude (desktop app and claude.ai)
 
-Claude Desktop reaches a remote server with a bearer key through the small `mcp-remote` bridge, which needs [Node.js](https://nodejs.org) 18 or later.
+Claude adds a remote MCP server as a **custom connector**, on claude.ai and in the desktop app. A connector can sign in with an API key, so it takes a Next Boards MCP key directly: no bridge and no Node.js needed.
+
+Claude connects to your site from the internet, so the site must be online over HTTPS. A local test site (`localhost`, `.test`) does not work here: use [Claude Code](claude-code.md) for that.
 
 ## Add the server
 
-1. In Claude Desktop, open **Settings → Developer → Edit Config**. This opens `claude_desktop_config.json`.
-2. Add the `nextboards` entry with your own address and MCP key:
+1. In Claude, open **Customize → Connectors** and choose **Add custom connector**.
+2. Give it a name, for example `Next Boards`, and paste your site's MCP server address:
+   `https://www.example.com/index.php?option=com_nextboards&task=mcp.handle&format=json`
+3. Under **Sign-in method**, choose **API key**.
+4. Under **Send as**, choose **Authorization: Bearer** (Claude adds the word `Bearer` itself) and paste your MCP key (`nbm_…`).
+5. Save. The Next Boards tools appear under the tools icon of the message box.
 
-```json
-{
-  "mcpServers": {
-    "nextboards": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "mcp-remote",
-        "https://www.example.com/index.php?option=com_nextboards&task=mcp.handle&format=json",
-        "--header",
-        "Authorization:${AUTH_HEADER}"
-      ],
-      "env": { "AUTH_HEADER": "Bearer nbm_your_key" }
-    }
-  }
-}
-```
+On Team and Enterprise plans the owner adds the connector and everyone shares the key entered there, so it acts as that key's owner. Give each person their own key in Claude Code or another client when you need changes recorded under their name.
 
-The header goes through the `AUTH_HEADER` variable on purpose: on Windows, Claude Desktop splits arguments at spaces, which would break `Bearer nbm_…`.
-
-3. Quit Claude Desktop completely and start it again. The tools appear under the tools icon of the message box.
+Source: [Getting started with custom connectors using remote MCP](https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp).
 
 ## Add the skills
 
 Download a folder from [`skills/`](../../skills/), zip it, and upload it under **Settings → Capabilities → Skills**. Start with `nextboards-mcp-workflows`.
-
-## Connectors on claude.ai
-
-Custom connectors on claude.ai sign in with OAuth. The Next Boards MCP server takes MCP keys only, so use Claude Desktop with the set-up above, or Claude Code.

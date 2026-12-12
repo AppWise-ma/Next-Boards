@@ -52,12 +52,13 @@ Authorization: Bearer nbm_your_key
 The **Connect** tab gives the set-up for each client with your address filled in. Step-by-step set-up:
 
 - [Claude Code](clients/claude-code.md)
-- [Claude Desktop](clients/claude-desktop.md)
+- [Claude (desktop app and claude.ai)](clients/claude-desktop.md)
+- [Codex](clients/codex.md)
 - [Gemini CLI](clients/gemini-cli.md)
 - [Google Antigravity](clients/antigravity.md)
 - [Grok Build (formerly Cursor)](clients/grok-build.md)
 - [VS Code (GitHub Copilot)](clients/vscode.md)
-- [Windsurf](clients/windsurf.md)
+- [Devin Desktop (formerly Windsurf)](clients/devin.md)
 - [Other clients](clients/other.md)
 
 ## What the assistant can do

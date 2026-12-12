@@ -23,7 +23,7 @@ with `AUTH_HEADER=Bearer nbm_your_key` in the environment.
 
 ## Clients that require OAuth
 
-ChatGPT connectors and claude.ai custom connectors sign in with OAuth. The Next Boards MCP server takes MCP keys only, so these clients cannot connect to it directly.
+The ChatGPT app (developer mode) and the Gemini app add MCP servers only with a sign-in (OAuth). The Next Boards MCP server takes MCP keys only, so these apps cannot connect to it directly. Claude (claude.ai and the desktop app) can: its custom connectors take an API key, see [Claude](claude-desktop.md).
 
 ## Test with curl
 
